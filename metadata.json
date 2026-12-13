@@ -1,0 +1,6 @@
+{
+  "name": "Quantum Multi-Asset Live Trading Terminal",
+  "description": "Integrated multi-asset live candlestick terminal with multi-provider market data failover, modular technical indicators, confluence signals, real-time alerts, paper trading, and offline tick simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
